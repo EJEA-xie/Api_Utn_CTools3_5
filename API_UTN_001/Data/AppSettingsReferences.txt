@@ -1,0 +1,10 @@
+﻿
+/*
+  render server examenCtoolsP1 - dpg-dcd9mf1ksfps739rccr0-a.oregon-postgres.render.com
+  bdd - ligautn
+  user - adminliga
+  pw - vDdFafZCip1zLlBRiCgqI9DlYjVAFhAp
+  contains - Project Fica (added)(current)
+  ligautn (ExCtoolsP1 , base)
+  hack_fica (PruebaCToolsP1 , base)
+*/
