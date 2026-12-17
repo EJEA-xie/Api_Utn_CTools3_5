@@ -21,7 +21,7 @@ namespace API_UTN_001.Data
 
             // Configuración explícita para Proveedor (su PK se llama CodigoCliente)
             modelBuilder.Entity<Proveedor>()
-                .HasKey(p => p.CodigoCliente);
+                .HasKey(p => p.idProv);
 
             // Relación Factura -> Cliente (1 a Muchos)
             modelBuilder.Entity<Factura>()

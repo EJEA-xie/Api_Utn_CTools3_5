@@ -40,7 +40,7 @@ public class ProveedoresController : ControllerBase
     [HttpPut("{id}")]
     public async Task<IActionResult> PutProveedor(int? id, Proveedor proveedor)
     {
-        if (id != proveedor.CodigoCliente)
+        if (id != proveedor.idProv)
         {
             return BadRequest();
         }
@@ -74,7 +74,7 @@ public class ProveedoresController : ControllerBase
         _context.Proveedores.Add(proveedor);
         await _context.SaveChangesAsync();
 
-        return CreatedAtAction("GetProveedor", new { id = proveedor.CodigoCliente }, proveedor);
+        return CreatedAtAction("GetProveedor", new { id = proveedor.idProv }, proveedor);
     }
 
     // DELETE: api/Proveedor/5
@@ -95,6 +95,6 @@ public class ProveedoresController : ControllerBase
 
     private bool ProveedorExists(int? id)
     {
-        return _context.Proveedores.Any(e => e.CodigoCliente == id);
+        return _context.Proveedores.Any(e => e.idProv == id);
     }
 }
